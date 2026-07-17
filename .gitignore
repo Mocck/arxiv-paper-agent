@@ -1,0 +1,9 @@
+papers/
+papers_record.xlsx
+new_papers.json
+crawled_ids.txt
+pending_llm_ids.txt
+
+__pycache__/
+*.py[cod]
+.DS_Store
